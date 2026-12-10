@@ -1,6 +1,5 @@
 # Kamen-Rider-Battride-War-PS3-English-Patch
-============================================================
-Game: Kamen Rider Battride War Sousei Memorial TV Sound Edition, BLJS10324, update 1.04.
+Kamen Rider Battride War Sousei Memorial TV Sound Edition, BLJS10324, update 1.04.
 This is a patch: it contains only the changes, so it needs your own copy of the game.
 
 WHAT'S TRANSLATED
