@@ -1,4 +1,4 @@
-# Kamen Rider Battride War Genesis (PS3) - English Patch
+# Kamen Rider Battride War (PS3) - English Patch
 
 <img width="2560" height="1440" alt="Title screen" src="https://github.com/user-attachments/assets/83645096-e5f6-4251-a259-e02bd46c330a" />
 
