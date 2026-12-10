@@ -3,6 +3,7 @@
 Kamen Rider Battride War Sousei Memorial TV Sound Edition, BLJS10324, update 1.04.
 This is a patch: it contains only the changes, so it needs your own copy of the game.
 
+DISCLOSURE: AI USED
 
 WHAT'S TRANSLATED
 - All menu, mission, story and dialogue text
