@@ -1,5 +1,5 @@
 # Kamen-Rider-Battride-War-PS3-English-Patch
-<img width="2560" height="1440" alt="Screenshot 2026-12-10 003543" src="https://github.com/user-attachments/assets/8372c0ac-004d-4393-a316-adeff84d5327" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-10 003242" src="https://github.com/user-attachments/assets/83645096-e5f6-4251-a259-e02bd46c330a" />
 Kamen Rider Battride War Sousei Memorial TV Sound Edition, BLJS10324, update 1.04.
 This is a patch: it contains only the changes, so it needs your own copy of the game.
 
