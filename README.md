@@ -44,6 +44,11 @@ Install on a PC first, then copy both patched folders to the device: the game fo
 and dev_hdd0\game\BLJS10324. Add the .yml patch in the emulator's patch settings or import it.
 Use the game as a folder, not an .iso.
 
+SCREENSHOTS
+<img width="2560" height="1440" alt="Screenshot 2026-12-10 003409" src="https://github.com/user-attachments/assets/01408bcc-5ed4-430e-8816-7bf20fa7d768" />
+<img width="2560" height="1440" alt="Screenshot 2026-12-10 003543" src="https://github.com/user-attachments/assets/6b8d216a-e5e0-469b-9fa9-82a9ce4ec940" />
+
+
 CREDITS
 - English translation: vrieza - Kamen Rider Battride War Genesis English Patch (PS4),
   https://github.com/vrieza/kamen-rider-battride-war-genesis-english-patch
