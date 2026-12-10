@@ -54,16 +54,16 @@ Single frames from the patched game running in RPCS3, not a full playthrough.
     <td><img src="https://github.com/user-attachments/assets/6b8d216a-e5e0-469b-9fa9-82a9ce4ec940" width="100%"></td>
   </tr>
   <tr>
-    <td align="center">CAPTION 1</td>
-    <td align="center">CAPTION 2</td>
+    <td align="center">Cutscene</td>
+    <td align="center">Pause Menu</td>
   </tr>
   <tr>
     <td><img src="https://github.com/user-attachments/assets/048412fa-9a2f-4543-ac43-1f1c69d8732b" width="100%"></td>
     <td><img src="https://github.com/user-attachments/assets/0bc7414a-bb0b-42cd-9eb3-0a46593e55af" width="100%"></td>
   </tr>
   <tr>
-    <td align="center">CAPTION 3</td>
-    <td align="center">CAPTION 4</td>
+    <td align="center">Rider Select</td>
+    <td align="center">Gameplay Screenshot</td>
   </tr>
 </table>
 
